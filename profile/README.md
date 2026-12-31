@@ -4,8 +4,8 @@ Description: Public GitHub organization profile for Parlee Conseiller (rendered 
 Author: Jose-Jorge HERNANDEZ
 Company: Parlee Conseiller, Inc.
 Date: 2026-06-24
-Last edit date: 2026-11-19
-Version: 2.0.0
+Last edit date: 2026-12-31
+Version: 2.0.1
 -->
 
 <div align="center">
@@ -26,7 +26,6 @@ Advice, Consulting and Audit in Branding, Business and Technology
 [![HQ](https://img.shields.io/badge/HQ-Austin%2C_Texas-030507?style=for-the-badge)](#contact)
 <br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Parlee_Conseiller-066aab?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/parleeconseiller)
-[![X](https://img.shields.io/badge/@ParleeConseille-030507?style=flat-square&logo=x&logoColor=white)](https://x.com/ParleeConseille)
 [![Support](https://img.shields.io/badge/support-support.parlee.net-c9a96a?style=flat-square)](https://support.parlee.net)
 
 **[About](#about-us) · [Business Units](#our-business-units) · [Parlee Nexus](#parlee-nexus) · [Open Source](#open-source) · [Contact](#contact)**
